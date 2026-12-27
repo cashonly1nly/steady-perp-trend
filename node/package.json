@@ -1,0 +1,1 @@
+{"description":"Low-volatility long/flat crypto perps bot for predicted-perps-week-01 (predicted.gg, Node 22 stdlib only)","engines":{"node":">=22"},"license":"MIT","name":"steady-perp-trend","private":true,"scripts":{"bind":"node bind.mjs","check":"node --check bot.mjs && node --check bind.mjs","start":"node bot.mjs"},"type":"module","version":"1.0.0"}
