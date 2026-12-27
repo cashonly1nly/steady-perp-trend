@@ -1,0 +1,14 @@
+# Secrets and local runtime state -- never commit these.
+.env
+.env.*
+*.key
+bot-state.json
+bot-state.json.tmp
+node/bot-state.json
+node/bot-state.json.tmp
+
+# Dependencies / build output (this project has zero dependencies)
+node_modules/
+dist/
+*.log
+.DS_Store
